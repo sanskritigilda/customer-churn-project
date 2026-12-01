@@ -1,0 +1,217 @@
+{
+  "test_customers": 1409,
+  "error_counts": {
+    "Correct": 1104,
+    "False positive": 201,
+    "False negative": 104
+  },
+  "false_negative_mean_probability": 0.18293597893865515,
+  "false_positive_mean_probability": 0.5238558145281291,
+  "by_contract": [
+    {
+      "Contract": "Month-to-month",
+      "Correct": 514,
+      "False negative": 61,
+      "False positive": 198
+    },
+    {
+      "Contract": "One year",
+      "Correct": 263,
+      "False negative": 34,
+      "False positive": 3
+    },
+    {
+      "Contract": "Two year",
+      "Correct": 327,
+      "False negative": 9,
+      "False positive": 0
+    }
+  ],
+  "calibration_by_decile": [
+    {
+      "probability_decile": 0,
+      "customers": 142,
+      "mean_predicted_probability": 0.0175,
+      "actual_churn_rate": 0.007
+    },
+    {
+      "probability_decile": 1,
+      "customers": 140,
+      "mean_predicted_probability": 0.031,
+      "actual_churn_rate": 0.0071
+    },
+    {
+      "probability_decile": 2,
+      "customers": 141,
+      "mean_predicted_probability": 0.0511,
+      "actual_churn_rate": 0.0567
+    },
+    {
+      "probability_decile": 3,
+      "customers": 141,
+      "mean_predicted_probability": 0.082,
+      "actual_churn_rate": 0.1206
+    },
+    {
+      "probability_decile": 4,
+      "customers": 141,
+      "mean_predicted_probability": 0.1327,
+      "actual_churn_rate": 0.1915
+    },
+    {
+      "probability_decile": 5,
+      "customers": 140,
+      "mean_predicted_probability": 0.2137,
+      "actual_churn_rate": 0.1929
+    },
+    {
+      "probability_decile": 6,
+      "customers": 141,
+      "mean_predicted_probability": 0.3367,
+      "actual_churn_rate": 0.3191
+    },
+    {
+      "probability_decile": 7,
+      "customers": 141,
+      "mean_predicted_probability": 0.4521,
+      "actual_churn_rate": 0.4255
+    },
+    {
+      "probability_decile": 8,
+      "customers": 141,
+      "mean_predicted_probability": 0.5765,
+      "actual_churn_rate": 0.5745
+    },
+    {
+      "probability_decile": 9,
+      "customers": 141,
+      "mean_predicted_probability": 0.759,
+      "actual_churn_rate": 0.7589
+    }
+  ],
+  "highest_probability_missed_churners": [
+    {
+      "customerID": "4667-OHGKG",
+      "Contract": "Month-to-month",
+      "tenure": 1,
+      "churn_probability": 0.3499564861798503
+    },
+    {
+      "customerID": "1963-VAUKV",
+      "Contract": "Month-to-month",
+      "tenure": 1,
+      "churn_probability": 0.3498815711784936
+    },
+    {
+      "customerID": "4211-MMAZN",
+      "Contract": "Month-to-month",
+      "tenure": 1,
+      "churn_probability": 0.3436142090452559
+    },
+    {
+      "customerID": "9286-DOJGF",
+      "Contract": "Month-to-month",
+      "tenure": 38,
+      "churn_probability": 0.3394348390143305
+    },
+    {
+      "customerID": "6711-VTNRE",
+      "Contract": "Month-to-month",
+      "tenure": 36,
+      "churn_probability": 0.3378876469226465
+    },
+    {
+      "customerID": "3923-CSIHK",
+      "Contract": "Month-to-month",
+      "tenure": 50,
+      "churn_probability": 0.3370882083769896
+    },
+    {
+      "customerID": "7623-TRNQN",
+      "Contract": "Month-to-month",
+      "tenure": 1,
+      "churn_probability": 0.3357182944246799
+    },
+    {
+      "customerID": "6227-HWPWX",
+      "Contract": "Month-to-month",
+      "tenure": 15,
+      "churn_probability": 0.3355689524198239
+    },
+    {
+      "customerID": "7579-OOPEC",
+      "Contract": "Month-to-month",
+      "tenure": 2,
+      "churn_probability": 0.3339045438271557
+    },
+    {
+      "customerID": "4905-JEFDW",
+      "Contract": "One year",
+      "tenure": 11,
+      "churn_probability": 0.3306850497423276
+    }
+  ],
+  "lowest_probability_false_alarms": [
+    {
+      "customerID": "0365-GXEZS",
+      "Contract": "Month-to-month",
+      "tenure": 18,
+      "churn_probability": 0.351123170148789
+    },
+    {
+      "customerID": "9812-GHVRI",
+      "Contract": "Month-to-month",
+      "tenure": 40,
+      "churn_probability": 0.3511268303699992
+    },
+    {
+      "customerID": "2960-NKRSO",
+      "Contract": "Month-to-month",
+      "tenure": 24,
+      "churn_probability": 0.3519126444346883
+    },
+    {
+      "customerID": "9979-RGMZT",
+      "Contract": "One year",
+      "tenure": 7,
+      "churn_probability": 0.3572072526973708
+    },
+    {
+      "customerID": "2720-FVBQP",
+      "Contract": "Month-to-month",
+      "tenure": 6,
+      "churn_probability": 0.3608730727060912
+    },
+    {
+      "customerID": "6710-HSJRD",
+      "Contract": "Month-to-month",
+      "tenure": 61,
+      "churn_probability": 0.3612669066131995
+    },
+    {
+      "customerID": "7129-ACFOG",
+      "Contract": "Month-to-month",
+      "tenure": 5,
+      "churn_probability": 0.3648797058941447
+    },
+    {
+      "customerID": "6173-GOLSU",
+      "Contract": "Month-to-month",
+      "tenure": 67,
+      "churn_probability": 0.3678023829450533
+    },
+    {
+      "customerID": "4760-THGOT",
+      "Contract": "Month-to-month",
+      "tenure": 43,
+      "churn_probability": 0.3679180130647469
+    },
+    {
+      "customerID": "3787-TRIAL",
+      "Contract": "Month-to-month",
+      "tenure": 21,
+      "churn_probability": 0.3680708939647948
+    }
+  ],
+  "interpretation": "False negatives are churners the model did not flag at the chosen threshold; false positives are retained customers who would receive an unnecessary offer. The decile table compares predicted probability with the observed churn rate."
+}

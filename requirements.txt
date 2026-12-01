@@ -1,0 +1,10 @@
+# Pinned to a tested, mutually compatible set (Python 3.12).
+pandas==2.2.3
+numpy==2.2.6
+scipy==1.14.1
+scikit-learn==1.7.2
+plotly==6.3.1
+streamlit==1.51.0
+shap==0.54.1
+ipykernel>=6.28
+nbformat>=5.9

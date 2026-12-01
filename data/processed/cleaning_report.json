@@ -1,0 +1,25 @@
+{
+  "input_rows": 7043,
+  "decisions": [
+    "Trimmed whitespace and converted empty strings to NaN in text columns.",
+    "Blank TotalCharges for tenure=0 customers set to 0 (not yet billed); any other blanks are left for training-fold median imputation.",
+    "Removed duplicate customer IDs and exact duplicate rows.",
+    "Mapped Churn Yes/No to 1/0; removed rows with invalid target or negative/non-numeric amounts.",
+    "customerID excluded from model features; imputation/encoding/scaling are fitted inside cross-validation folds to prevent data leakage."
+  ],
+  "total_charges_blank_before": 11,
+  "total_charges_zero_tenure_filled": 11,
+  "total_charges_unexplained_missing": 0,
+  "duplicate_customer_ids_removed": 0,
+  "duplicate_rows_removed": 0,
+  "invalid_target_rows_removed": 0,
+  "invalid_numeric_rows_removed": 0,
+  "target_labels_seen": [
+    "No",
+    "Yes"
+  ],
+  "output_rows": 7043,
+  "rows_removed": 0,
+  "churn_rate": 0.2653698707936959,
+  "missing_model_features": 0
+}

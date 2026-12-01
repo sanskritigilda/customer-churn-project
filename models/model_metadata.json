@@ -1,0 +1,185 @@
+{
+  "selected_model": "Gradient Boosting",
+  "best_params": {
+    "learning_rate": 0.05,
+    "max_depth": 2,
+    "n_estimators": 200
+  },
+  "threshold": 0.35,
+  "threshold_rule": "F1-maximising threshold on the validation partition with recall >= 0.60; falls back to plain F1 maximum if that floor is unreachable.",
+  "selection_rationale": "Gradient Boosting had the best validation ROC-AUC (0.8385, next best 0.8369) and acceptable F1 (0.5723) / recall (0.5027). Accuracy was not used for selection because only 26.5% of customers churn.",
+  "comparison": {
+    "Logistic Regression": {
+      "accuracy": 0.7444996451383961,
+      "precision": 0.5121951219512195,
+      "recall": 0.786096256684492,
+      "f1": 0.620253164556962,
+      "roc_auc": 0.8369126043039087,
+      "average_precision": 0.6432278609812809,
+      "confusion_matrix": [
+        [
+          755,
+          280
+        ],
+        [
+          80,
+          294
+        ]
+      ],
+      "cv_roc_auc": 0.8480544561692529,
+      "best_params": {
+        "C": 10.0
+      }
+    },
+    "Decision Tree": {
+      "accuracy": 0.7388218594748048,
+      "precision": 0.5051724137931034,
+      "recall": 0.7834224598930482,
+      "f1": 0.6142557651991615,
+      "roc_auc": 0.8146658399855331,
+      "average_precision": 0.5902198105622822,
+      "confusion_matrix": [
+        [
+          748,
+          287
+        ],
+        [
+          81,
+          293
+        ]
+      ],
+      "cv_roc_auc": 0.822538193934267,
+      "best_params": {
+        "max_depth": 5,
+        "min_samples_leaf": 5
+      }
+    },
+    "Random Forest": {
+      "accuracy": 0.7707594038325053,
+      "precision": 0.5495145631067961,
+      "recall": 0.7566844919786097,
+      "f1": 0.6366704161979753,
+      "roc_auc": 0.8347968172776357,
+      "average_precision": 0.6306463294649616,
+      "confusion_matrix": [
+        [
+          803,
+          232
+        ],
+        [
+          91,
+          283
+        ]
+      ],
+      "cv_roc_auc": 0.8470698319938853,
+      "best_params": {
+        "max_depth": 10,
+        "min_samples_leaf": 5
+      }
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.8005677785663591,
+      "precision": 0.6643109540636042,
+      "recall": 0.5026737967914439,
+      "f1": 0.5722983257229832,
+      "roc_auc": 0.8385310909607585,
+      "average_precision": 0.6439720966845741,
+      "confusion_matrix": [
+        [
+          940,
+          95
+        ],
+        [
+          186,
+          188
+        ]
+      ],
+      "cv_roc_auc": 0.8499872826643514,
+      "best_params": {
+        "learning_rate": 0.05,
+        "max_depth": 2,
+        "n_estimators": 200
+      }
+    }
+  },
+  "split": {
+    "train": 4225,
+    "validation": 1409,
+    "test": 1409,
+    "test_fraction": 0.2,
+    "random_state": 42
+  },
+  "class_balance": 0.2653698707936959,
+  "target_label": "Churn = 1 means the customer churned",
+  "feature_columns": [
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod"
+  ],
+  "encoded_features": [
+    "num__tenure",
+    "num__MonthlyCharges",
+    "num__TotalCharges",
+    "cat__gender_Female",
+    "cat__gender_Male",
+    "cat__SeniorCitizen_0",
+    "cat__SeniorCitizen_1",
+    "cat__Partner_No",
+    "cat__Partner_Yes",
+    "cat__Dependents_No",
+    "cat__Dependents_Yes",
+    "cat__PhoneService_No",
+    "cat__PhoneService_Yes",
+    "cat__MultipleLines_No",
+    "cat__MultipleLines_No phone service",
+    "cat__MultipleLines_Yes",
+    "cat__InternetService_DSL",
+    "cat__InternetService_Fiber optic",
+    "cat__InternetService_No",
+    "cat__OnlineSecurity_No",
+    "cat__OnlineSecurity_No internet service",
+    "cat__OnlineSecurity_Yes",
+    "cat__OnlineBackup_No",
+    "cat__OnlineBackup_No internet service",
+    "cat__OnlineBackup_Yes",
+    "cat__DeviceProtection_No",
+    "cat__DeviceProtection_No internet service",
+    "cat__DeviceProtection_Yes",
+    "cat__TechSupport_No",
+    "cat__TechSupport_No internet service",
+    "cat__TechSupport_Yes",
+    "cat__StreamingTV_No",
+    "cat__StreamingTV_No internet service",
+    "cat__StreamingTV_Yes",
+    "cat__StreamingMovies_No",
+    "cat__StreamingMovies_No internet service",
+    "cat__StreamingMovies_Yes",
+    "cat__Contract_Month-to-month",
+    "cat__Contract_One year",
+    "cat__Contract_Two year",
+    "cat__PaperlessBilling_No",
+    "cat__PaperlessBilling_Yes",
+    "cat__PaymentMethod_Bank transfer (automatic)",
+    "cat__PaymentMethod_Credit card (automatic)",
+    "cat__PaymentMethod_Electronic check",
+    "cat__PaymentMethod_Mailed check"
+  ],
+  "class_imbalance_handling": "class_weight='balanced' / 'balanced_subsample' where supported; Gradient Boosting has no class-weight option, so ROC-AUC and a tuned threshold were used instead of resampling.",
+  "scoring_note": "No SMOTE/oversynthesis was used: no imbalanced-learn dependency and class weights are sufficient here."
+}
